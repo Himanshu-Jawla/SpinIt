@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>SpinIt · Party Requests</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://itunes.apple.com">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">SpinIt</div>
+
+    <div class="room-controls">
+      <label class="room-code">
+        <span>Room</span>
+        <input id="roomInput" placeholder="e.g. CLUB42" maxlength="12" />
+      </label>
+      <button id="createRoomBtn" class="btn primary">Create</button>
+      <button id="joinRoomBtn" class="btn">Join</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="now-playing card">
+      <div class="np-art" id="npArt"></div>
+      <div class="np-meta">
+        <div class="eyebrow">Now Playing</div>
+        <h2 id="npTitle">—</h2>
+        <p id="npArtist" class="muted">—</p>
+        <div class="np-actions">
+          <button id="playNextBtn" class="btn glow">Play Next</button>
+          <button id="clearNpBtn" class="btn">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="request card">
+      <h3>Request a track</h3>
+      <div class="request-row">
+        <input id="searchInput" class="search" type="search" placeholder="Search songs or paste a name…" autocomplete="off" />
+        <button id="requestBtn" class="btn primary">Add</button>
+      </div>
+      <ul id="suggestList" class="suggest"></ul>
+    </section>
+
+    <section class="queue card">
+      <div class="queue-head">
+        <h3>Queue</h3>
+        <div class="queue-tools">
+          <button id="shuffleBtn" class="btn">Shuffle Ties</button>
+          <button id="clearQueueBtn" class="btn">Clear Queue</button>
+        </div>
+      </div>
+      <ul id="queueList" class="queue-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 SpinIt · By HIMANSHU JAWLA · Powered by iTunes Search API</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
